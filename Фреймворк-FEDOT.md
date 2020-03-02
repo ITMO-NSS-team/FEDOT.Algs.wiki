@@ -1,3 +1,6 @@
+## Концепкция фреймворка
+![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/fw_concept.png)
+
 ## Структура фреймворка
 * Ядро фреймворка, сконфигурированное под различные классы задач, например:
 	- для предсказательного моделирования;
@@ -7,8 +10,9 @@
 
 * Отчуждаемые композитные модели (цепочки моделей) для решения конкретных предметных задач (социо-финансовых, гидрометеорологических, физических и др.)
 
+Состав фреймворка:
+![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/fw_concept_ext.png)
 
-![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/fw_concept.png)
 
 ## Ключевые преимущества
 
