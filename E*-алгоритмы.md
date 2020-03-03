@@ -12,8 +12,8 @@
 
 * [Описание](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:description)
 * [Эволюционная составляющая ](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:evolution)
-* Регрессионная составляющая
-* Пример 
+* [Регрессионная составляющая](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:regression)
+* [Пример использования](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:results_example)
 
 Может использоваться как:
 * Самостоятельный алгоритм для машинного обучения (моделирование)
