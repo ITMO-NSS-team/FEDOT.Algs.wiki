@@ -11,7 +11,7 @@
 #  Модели в виде однородных дифференциальных уравнений
 
 * [Описание](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:description)
-* Эволюционная составляющая
+* [Эволюционная составляющая ](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:evolution)
 * Регрессионная составляющая
 * Пример 
 
