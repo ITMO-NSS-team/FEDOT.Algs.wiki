@@ -21,3 +21,7 @@
 ## Потоки данных и потоки выполнения
 
 ![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/chain.png)
+
+## UML-описание
+Структура классов:
+https://github.com/J3FALL/THEODOR/raw/master/design/figures/diag_classes.png
