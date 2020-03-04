@@ -23,5 +23,5 @@
 ![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/chain.png)
 
 ## UML-описание
-Структура классов:
+Диограмма классов:
 ![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/diag_classes.png)
