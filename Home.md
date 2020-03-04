@@ -3,5 +3,5 @@
 ## Состав фреймворка:
 ![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/fw_concept_ext.png)
 
-## Концепция фреймворка
+## Применимость
 ![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/fw_concept.png)
