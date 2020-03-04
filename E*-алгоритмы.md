@@ -11,6 +11,7 @@
 #  Модели в виде однородных дифференциальных уравнений
 
 * [Описание](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:description)
+* [Анимационный ролик](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:animation)
 * [Эволюционная составляющая ](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:evolution)
 * [Регрессионная составляющая](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:regression)
 * [Пример использования](https://github.com/ITMO-NSS-team/FEDOT.Algs/wiki/EPDE:results_example)
