@@ -1,0 +1,1 @@
+![EPDE Animation](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/estar/img/epde_animation.gif)
