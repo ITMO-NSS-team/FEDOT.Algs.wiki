@@ -24,4 +24,4 @@
 
 ## UML-описание
 Структура классов:
-https://github.com/J3FALL/THEODOR/raw/master/design/figures/diag_classes.png
+![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/diag_classes.png)
