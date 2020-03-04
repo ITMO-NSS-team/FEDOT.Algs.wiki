@@ -23,5 +23,5 @@
 Диаграмма классов:
 ![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/diag_classes.png)
 
-Диаграмма активити - основные этапы композирующего алгоритма:
+Диаграмма деятельности - основные этапы композирующего алгоритма:
 ![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/composer-diagrams/gp_comp/img/composer_activity.png)
