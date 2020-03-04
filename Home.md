@@ -6,4 +6,5 @@ FEDOT - фреймворк для генеративного автоматич�
 ![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/fw_concept_ext.png)
 
 ## Применимость
-![](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/fw_concept.png)
+
+<img src="https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/gp_comp/img/fw_concept.png" width="400">
