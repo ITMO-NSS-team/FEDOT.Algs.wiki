@@ -1,0 +1,1 @@
+![LASSO regression animation](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/estar/img/LASSO_illustration.gif)
