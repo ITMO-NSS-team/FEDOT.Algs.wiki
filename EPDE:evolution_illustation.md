@@ -1,0 +1,1 @@
+![Evolution operator animation](https://github.com/ITMO-NSS-team/FEDOT.Algs/blob/master/estar/img/evo_operators.gif)
