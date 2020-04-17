@@ -4,6 +4,8 @@ The automatic machine learning (AutoML) approaches becomes highly demanded in re
 
 On the other hand, pure ML-based solutions can not solve (with a satisfactory trade-off between quality and resources consumption) the wide range of real-world problems and mostly focused at specific classes of problems (e.g. image recognition, text mining, etc.). Today, the ML-based solutions often lose to solutions on a base of domain-specific models. For example, a lot of physics-based problems can be solved more efficiently with equation-based models: both data-driven [3] and domain-specific numerical models. Also, the simulation quality can be increased using the hybrid approach [4]. 
 
+![](https://ibb.co/jT9Cd1N)
+
 To implement this concepts and make it applicable for real problems problems, we started to develop the toolbox named **FEDOT**.
 
 **F**edot is the **E**xpert-compatitive **D**ata-driven **O**ptimisation **T**oolbox, that allow to solve complex AutoML problems in effective and interpretable way.
