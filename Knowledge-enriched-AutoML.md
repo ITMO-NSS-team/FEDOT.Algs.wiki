@@ -4,7 +4,15 @@ The automatic machine learning (AutoML) approaches becomes highly demanded in re
 
 On the other hand, pure ML-based solutions can not solve (with a satisfactory trade-off between quality and resources consumption) the wide range of real-world problems and mostly focused at specific classes of problems (e.g. image recognition, text mining, etc.). Today, the ML-based solutions often lose to solutions on a base of domain-specific models. For example, a lot of physics-based problems can be solved more efficiently with equation-based models: both data-driven [3] and domain-specific numerical models. Also, the simulation quality can be increased using the hybrid approach [4]. 
 
+The source code of algorithm for the equatuion algorithms identification is available in the \cite{https://github.com/ITMO-NSS-team/FEDOT.Algs/tree/master/estar}.
 
-To implement this concepts and make it applicable for real problems problems, we developed **FEDOT**.
+To implement this concepts and make it applicable for real problems problems, we started to develop the toolbox named **FEDOT**.
 
 **F**edot is the **E**xpert-compatitive **D**ata-driven **O**ptimisation **T**oolbox, that allow to solve complex AutoML problems in effective and interpretable way.
+
+This repository contains implementations of various algorithms included in the FEDOT.
+
+At the moment 2 major algorithms are presented:
+
+- Algorithm [E*](https://github.com/ITMO-NSS-team/FEDOT.Algs/tree/master/estar) that allows to construct data-driven models from various elementary functions;
+- Algorithm [GPComp](https://github.com/ITMO-NSS-team/FEDOT.Algs/tree/master/gp_comp), which allows to compose chains of ML models by a given requirements;
