@@ -1,1 +1,1 @@
-[![Video Illustration](https://res.cloudinary.com/marcomontalbano/image/upload/v1587739324/video_to_markdown/images/youtube--Mrwy8FNZ08A-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://youtu.be/cEnAnWQvIKE "Video Illustration")
+[![Video Illustration](http://img.youtube.com/vi/cEnAnWQvIKE/0.jpg)](http://www.youtube.com/watch?v=cEnAnWQvIKE "EPDE Animation")
