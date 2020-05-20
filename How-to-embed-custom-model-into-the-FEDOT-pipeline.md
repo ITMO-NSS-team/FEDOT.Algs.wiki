@@ -48,12 +48,13 @@ class SkLearnEvaluationStrategy(EvaluationStrategy):
         ModelTypesIdsEnum.knn: SklearnKNN,
     }
     def fit(self, train_data: InputData):
-    sklearn_model = self._sklearn_model_impl()
-    sklearn_model.fit(train_data.features,
-train_data.target.ravel())
-    return sklearn_model
-   def predict(self, trained_model, predict_data: InputData) -> OutputData:
-    raise NotImplementedError()
+        sklearn_model = self._sklearn_model_impl()
+        sklearn_model.fit(train_data.features,
+        train_data.target.ravel())
+        return sklearn_model
+
+    def predict(self, trained_model, predict_data: InputData) -> OutputData:
+        raise NotImplementedError()
 
 
 class SkLearnClassificationStrategy(SkLearnEvaluationStrategy):
