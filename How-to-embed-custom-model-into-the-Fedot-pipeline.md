@@ -24,7 +24,7 @@ self._initialise_models_group(models=[ModelTypesIdsEnum.rf,
                               task_type=[MachineLearningTasksEnum.classification],
                               parent=ml)
 ```
-Notice the parent parameter values are available in ModelGroupsIdsEnum class. You may also check for available task types in MachineLearningTasksEnum class described in core/repository/task_type.py.
+! Notice the parent parameter values are available in ModelGroupsIdsEnum class. You may also check for available task types in MachineLearningTasksEnum class described in core/repository/task_type.py.
 
 Every model in FEDOT has quite a familiar interface with fit and predict methods. Any model uses what is called a ‘strategy pattern’ for the model evaluation. In other words, it has _eval_strategy parameter defined by the model type user passes to the Model class constructor and the task type.
 Check for it at core/models/model.py
@@ -77,7 +77,7 @@ strategies_for_tasks = {
     MachineLearningTasksEnum.classification: [SkLearnClassificationStrategy, AutoMLEvaluationStrategy],
 }
 ```
-3. Add your model_type to the corresponding strategy list at the same place.
+2. Add your model_type to the corresponding strategy list at the same place.
 ```Python
 models_for_strategies = {
     SkLearnClassificationStrategy: [ModelTypesIdsEnum.xgboost, ModelTypesIdsEnum.knn, ModelTypesIdsEnum.logit]
