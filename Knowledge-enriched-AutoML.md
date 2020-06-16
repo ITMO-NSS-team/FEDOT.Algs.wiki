@@ -1,3 +1,7 @@
+## Please notice
+
+The main version of the documentation is located in https://itmo-nss-team.github.io/FEDOT.Docs.
+
 ## Knowledge enriched AutoML: main ideas and concepts
 
 The automatic machine learning (AutoML) approaches becomes highly demanded in recent years. Nowadays, there are several popular frameworks for AutoML: H2O, TPOT, AutoSklearn, MLBOX, AutoKeras. Although AutoML is mostly focused on relatively simple tasks of hyperparameters optimization, input data preprocessing, selection of single model or models set (this approach also referred to as Combined Algorithm Selection and Hyperparameters optimisation - CASH), since the overall learning and meta-learning process is extremely expensive. 
